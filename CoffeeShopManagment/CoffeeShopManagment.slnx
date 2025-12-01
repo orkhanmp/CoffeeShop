@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/00.Core/">
+    <Project Path="../00.Core/Core/Core.csproj" />
+  </Folder>
+  <Folder Name="/01.Entities/">
+    <Project Path="../01.Entities/Entities/Entities.csproj" />
+  </Folder>
+  <Folder Name="/02.DataAccessLayer/">
+    <Project Path="../02.DataAccessLibrary/DataAccessLibrary/DataAccessLayer.csproj" />
+  </Folder>
+  <Folder Name="/03.BusinessLogicLayer/">
+    <Project Path="../03.BusinessLogicLayer/BusinessLogicLayer/BusinessLogicLayer.csproj" />
+  </Folder>
+  <Project Path="CoffeeShopManagment.csproj" />
+</Solution>

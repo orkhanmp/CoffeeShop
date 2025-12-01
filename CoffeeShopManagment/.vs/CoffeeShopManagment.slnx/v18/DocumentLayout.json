@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\CoffeeShopManagment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\concrete\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\concrete\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\concrete\\orderitemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\concrete\\customermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\abstract\\iorderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\abstract\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\abstract\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\configuration\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\concrete\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\concrete\\orderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\concrete\\orderitemdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\abstract\\iproductdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\abstract\\iorderitemdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\abstract\\icustomerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\abstract\\iorderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\concrete\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72DA4839-FA82-4227-BADD-07B1025C657B}|..\\03.BusinessLogicLayer\\BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\03.businesslogiclayer\\businesslogiclayer\\abstract\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A1EADF3-53F7-4B25-A205-37E35F18B38A}|..\\01.Entities\\Entities\\Entities.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\01.entities\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A1EADF3-53F7-4B25-A205-37E35F18B38A}|..\\01.Entities\\Entities\\Entities.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\01.entities\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A1EADF3-53F7-4B25-A205-37E35F18B38A}|..\\01.Entities\\Entities\\Entities.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\01.entities\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A1EADF3-53F7-4B25-A205-37E35F18B38A}|..\\01.Entities\\Entities\\Entities.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\01.entities\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF3DD4-540F-4F5A-A244-ED3EAD231AD4}|..\\02.DataAccessLibrary\\DataAccessLibrary\\DataAccessLibrary.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\02.dataaccesslibrary\\dataaccesslibrary\\datacontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAD6EA5-AB33-433C-B6D8-2E38503BB918}|..\\00.Core\\Core\\Core.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\00.core\\core\\abstract\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAD6EA5-AB33-433C-B6D8-2E38503BB918}|..\\00.Core\\Core\\Core.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\00.core\\core\\concrete\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AAD6EA5-AB33-433C-B6D8-2E38503BB918}|..\\00.Core\\Core\\Core.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\00.core\\core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBACE1F1-522E-4C74-9715-0F9AD6F9CB0E}|CoffeeShopManagment.csproj|c:\\users\\orkhan\\desktop\\orkhan\\csharp\\coffeeshop\\coffeeshop\\coffeeshopmanagment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBACE1F1-522E-4C74-9715-0F9AD6F9CB0E}|CoffeeShopManagment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerManager.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\CustomerManager.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\CustomerManager.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\CustomerManager.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\CustomerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:19:11.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderItemManager.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderItemManager.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderItemManager.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderItemManager.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderItemManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:19:53.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\ProductManager.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\ProductManager.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\ProductManager.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\ProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:20:09.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Configuration\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Configuration\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Configuration\\ProductConfiguration.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Configuration\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:05:57.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderManager.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderManager.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderManager.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderManager.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Concrete\\OrderManager.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:19:35.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IProductService.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IProductService.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IProductService.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:12:20.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderService.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderService.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:16:43.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOrderItemService.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderItemService.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderItemService.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderItemService.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\IOrderItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:17:45.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\CustomerDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\CustomerDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\CustomerDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\CustomerDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:53:57.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:54:09.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderItemDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderItemDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderItemDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderItemDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\OrderItemDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:54:24.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IProductDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IProductDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IProductDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IProductDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:51:05.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IOrderItemDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderItemDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderItemDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderItemDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderItemDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:50:51.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICustomerDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\ICustomerDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\ICustomerDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\ICustomerDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\ICustomerDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:50:16.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IOrderDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Abstract\\IOrderDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:50:37.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductDAL.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\ProductDAL.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\ProductDAL.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\ProductDAL.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\Concrete\\ProductDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:54:34.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\ICustomerService.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\ICustomerService.cs",
+              "RelativeToolTip": "..\\03.BusinessLogicLayer\\BusinessLogicLayer\\Abstract\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:16:23.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\DataContext\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\02.DataAccessLibrary\\DataAccessLibrary\\DataContext\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\02.DataAccessLibrary\\DataAccessLibrary\\DataContext\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\02.DataAccessLibrary\\DataAccessLibrary\\DataContext\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:55:38.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\01.Entities\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\Customer.cs",
+              "RelativeToolTip": "..\\01.Entities\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:40:50.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "..\\01.Entities\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\Order.cs",
+              "RelativeToolTip": "..\\01.Entities\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:41:23.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "..\\01.Entities\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "..\\01.Entities\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:41:26.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "..\\01.Entities\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\01.Entities\\Entities\\Product.cs",
+              "RelativeToolTip": "..\\01.Entities\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:41:28.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\00.Core\\Core\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "..\\00.Core\\Core\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\00.Core\\Core\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "..\\00.Core\\Core\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:23:46.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\00.Core\\Core\\Concrete\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\00.Core\\Core\\Concrete\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\00.Core\\Core\\Concrete\\BaseRepository.cs",
+              "RelativeToolTip": "..\\00.Core\\Core\\Concrete\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:23:32.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\00.Core\\Core\\Abstract\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\00.Core\\Core\\Abstract\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\00.Core\\Core\\Abstract\\IBaseRepository.cs",
+              "RelativeToolTip": "..\\00.Core\\Core\\Abstract\\IBaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:23:11.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\CoffeeShopManagment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\orkhan\\Desktop\\Orkhan\\CSharp\\CoffeeShop\\CoffeeShop\\CoffeeShopManagment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:16:49.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
