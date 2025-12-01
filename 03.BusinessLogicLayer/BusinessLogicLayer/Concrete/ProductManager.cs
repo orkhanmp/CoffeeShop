@@ -1,4 +1,6 @@
 ﻿using BusinessLogicLayer.Abstract;
+using BusinessLogicLayer.Extension;
+using BusinessLogicLayer.Validation;
 using Core.Result.Abstract;
 using Core.Result.Concrete;
 using DataAccessLayer.Abstract;
@@ -20,6 +22,12 @@ namespace BusinessLogicLayer.Concrete
         }
         public IResult AddProduct(Product product)
         {
+            var validationValidator = new ProductValidation();
+            var validationResult = validationValidator.Validate(product);
+
+            if (!validationResult.IsValid)
+            return new ErrorResult(validationResult.Errors.FluentErrorString());
+
             productDAL.Add(product);
             return new SuccessResult("Product added successfully.");
 
@@ -27,8 +35,16 @@ namespace BusinessLogicLayer.Concrete
 
         public IResult DeleteProduct(int id)
         {
-            productDAL.Delete(new Product { Id = id });
-            return new SuccessResult("Product deleted successfully.");
+            var dataId = productDAL.Get(x => x.Id == id);
+
+            if (dataId is not null)
+            {
+                dataId.Deleted = id;
+                productDAL.Update(dataId);
+                return new SuccessResult("Product deleted successfully.");
+            }
+
+            return new ErrorResult("Product not found.");
 
         }
 
@@ -48,9 +64,17 @@ namespace BusinessLogicLayer.Concrete
 
         public IResult UpdateProduct(Product product)
         {
+            var validationValidator = new ProductValidation();
+            var validationResult = validationValidator.Validate(product);
+            if (!validationResult.IsValid)
+                return new ErrorResult(validationResult.Errors.FluentErrorString());
+
             productDAL.Update(product);
             return new SuccessResult("Product updated successfully.");
 
         }
+
+        
+
     }
 }

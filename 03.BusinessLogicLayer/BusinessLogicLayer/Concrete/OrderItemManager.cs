@@ -1,4 +1,6 @@
 ﻿using BusinessLogicLayer.Abstract;
+using BusinessLogicLayer.Extension;
+using BusinessLogicLayer.Validation;
 using Core.Result.Abstract;
 using Core.Result.Concrete;
 using DataAccessLayer.Abstract;
@@ -20,6 +22,11 @@ namespace BusinessLogicLayer.Concrete
         }
         public IResult AddOrderItem(OrderItem orderItem)
         {
+            var validationValidator = new OrderItemValidation();
+            var validationResult = validationValidator.Validate(orderItem);
+            if (!validationResult.IsValid)
+                return new ErrorResult(validationResult.Errors.FluentErrorString());
+
             orderItemDAL.Add(orderItem);
             return new SuccessResult("OrderItem added successfully.");
 
@@ -27,8 +34,15 @@ namespace BusinessLogicLayer.Concrete
 
         public IResult DeleteOrderItem(int id)
         {
-            orderItemDAL.Delete(new OrderItem { Id = id });
-            return new SuccessResult("OrderItem deleted successfully.");
+            
+            var dataId = orderItemDAL.Get(x => x.Id == id);
+            if (dataId is not null)
+            {
+                dataId.Deleted = id;
+                orderItemDAL.Update(dataId);
+                return new SuccessResult("OrderItem deleted successfully.");
+            }
+            return new ErrorResult("OrderItem not found.");
 
         }
 
@@ -48,6 +62,11 @@ namespace BusinessLogicLayer.Concrete
 
         public IResult UpdateOrderItem(OrderItem orderItem)
         {
+            var validationValidator = new OrderItemValidation();
+            var validationResult = validationValidator.Validate(orderItem);
+            if (!validationResult.IsValid)
+                return new ErrorResult(validationResult.Errors.FluentErrorString());
+
             orderItemDAL.Update(orderItem);
             return new SuccessResult("OrderItem updated successfully.");
 

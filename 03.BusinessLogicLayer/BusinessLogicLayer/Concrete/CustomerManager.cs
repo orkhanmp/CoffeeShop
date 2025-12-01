@@ -1,4 +1,7 @@
 ﻿using BusinessLogicLayer.Abstract;
+using BusinessLogicLayer.Extension;
+using BusinessLogicLayer.Validation;
+using Core.BusinessCheck;
 using Core.Result.Abstract;
 using Core.Result.Concrete;
 using DataAccessLayer.Abstract;
@@ -20,6 +23,13 @@ namespace BusinessLogicLayer.Concrete
         }
         public IResult AddCustomer(Customer customer)
         {
+            var validationValidator = new CustomerValidation();
+            var validationResult = validationValidator.Validate(customer);
+
+            if (!validationResult.IsValid)
+                return new ErrorResult(validationResult.Errors.FluentErrorString());           
+
+
             customerDAL.Add(customer);
             return new SuccessResult("Customer added successfully.");
 
@@ -27,8 +37,16 @@ namespace BusinessLogicLayer.Concrete
 
         public IResult DeleteCustomer(int id)
         {
-            customerDAL.Delete(new Customer { Id = id });
-            return new SuccessResult("Customer deleted successfully.");
+            var dataId = customerDAL.Get(x => x.Id == id);
+
+            if (dataId is not null)
+            {
+                dataId.Deleted = id;
+                customerDAL.Update(dataId);
+                return new SuccessResult("Customer deleted successfully.");
+            }
+
+            return new ErrorResult("Customer not found.");
 
         }
 
@@ -48,6 +66,12 @@ namespace BusinessLogicLayer.Concrete
 
         public IResult UpdateCustomer(Customer customer)
         {
+            var validationValidator = new CustomerValidation();
+            var validationResult = validationValidator.Validate(customer);
+
+            if (!validationResult.IsValid)
+                return new ErrorResult(validationResult.Errors.FluentErrorString());
+
             customerDAL.Update(customer);
             return new SuccessResult("Customer updated successfully.");
 
